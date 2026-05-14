@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Voltex Login</title>
+
+<link rel="stylesheet"
+href="style.css">
+
+</head>
+
+<body class="login-page">
+
+<div class="glow"></div>
+
+<div class="container">
+
+<h1 class="title">
+WELCOME TO <br> VOLTEX
+</h1>
+
+<div class="login-box">
+
+<h2>LOGIN</h2>
+
+<input
+type="text"
+id="username"
+placeholder="Username">
+
+<input
+type="password"
+id="password"
+placeholder="Password">
+
+<button
+class="login-btn"
+onclick="login()">
+
+LOGIN
+
+</button>
+
+<p id="error-message"
+style="margin-top:20px;
+color:red;
+display:none;">
+
+INVALID USERNAME OR PASSWORD
+
+</p>
+
+<p>ACCESS THE FUTURE</p>
+
+</div>
+
+</div>
+
+<script>
+
+function login(){
+
+const username =
+document.getElementById(
+"username").value;
+
+const password =
+document.getElementById(
+"password").value;
+
+if(
+username === "voltex1234"
+&&
+password === "voltex12345"
+){
+
+window.location.href =
+"dashboard.html";
+
+}
+else{
+
+document.getElementById(
+"error-message").style.display =
+"block";
+}
+}
+
+</script>
+
+</body>
+</html>
